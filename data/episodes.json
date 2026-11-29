@@ -1,5 +1,28 @@
 [
  {
+  "day": 5,
+  "week": 1,
+  "track": "Commercial Lease Mechanics & Deal Fluency",
+  "kind": "bridge",
+  "title": "Finance-to-Director Bridge: Turning Occupancy Cost Ledgers Into Renewal Leverage",
+  "takeaway": "Walk into every renewal with three verified facts from your own ledger: true all-in $/SF, CAM variance history, and open landlord service failures.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-005",
+  "publishedAt": "2026-11-29T12:00:00",
+  "audioPath": "/audio/day-005-finance-to-director-bridge-turning-occupancy-cost-ledgers-in-6210189.mp3",
+  "transcriptPath": "/transcripts/day-005-6210189.txt",
+  "audioBytes": 6210189,
+  "durationSeconds": 517,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1416,
+   "lra": 3.8,
+   "lufs": -17.0,
+   "dipSeconds": 0.2,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 4,
   "week": 1,
   "track": "Commercial Lease Mechanics & Deal Fluency",
