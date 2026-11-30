@@ -1,5 +1,28 @@
 [
  {
+  "day": 6,
+  "week": 1,
+  "track": "Commercial Lease Mechanics & Deal Fluency",
+  "kind": "red_flags",
+  "title": "Five Lease Clauses That Quietly Cost Institutions Hundreds of Thousands",
+  "takeaway": "Strike relocation rights on specialized space, require an SNDA with non-disturbance, and check open claims before signing any estoppel.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-006",
+  "publishedAt": "2026-11-30T12:00:00",
+  "audioPath": "/audio/day-006-five-lease-clauses-that-quietly-cost-institutions-hundreds-o-5370381.mp3",
+  "transcriptPath": "/transcripts/day-006-5370381.txt",
+  "audioBytes": 5370381,
+  "durationSeconds": 447,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1232,
+   "lra": 3.9,
+   "lufs": -17.0,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 5,
   "week": 1,
   "track": "Commercial Lease Mechanics & Deal Fluency",
