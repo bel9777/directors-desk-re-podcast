@@ -1,5 +1,28 @@
 [
  {
+  "day": 7,
+  "week": 1,
+  "track": "Commercial Lease Mechanics & Deal Fluency",
+  "kind": "panel_qa",
+  "title": "Week 1 Executive & Panel Q&A Drill: Lease Mechanics Fluency",
+  "takeaway": "Practice answering each question in three clean beats: the principle, the financial risk, and what you require in the lease.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-007",
+  "publishedAt": "2026-12-01T12:00:00",
+  "audioPath": "/audio/day-007-week-1-executive-panel-q-a-drill-lease-mechanics-fluency-5829165.mp3",
+  "transcriptPath": "/transcripts/day-007-5829165.txt",
+  "audioBytes": 5829165,
+  "durationSeconds": 485,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1326,
+   "lra": 3.6,
+   "lufs": -16.7,
+   "dipSeconds": 0.1,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 6,
   "week": 1,
   "track": "Commercial Lease Mechanics & Deal Fluency",
