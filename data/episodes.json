@@ -1,5 +1,28 @@
 [
  {
+  "day": 8,
+  "week": 2,
+  "track": "Transaction Strategy & Negotiation Playbook",
+  "kind": "lesson",
+  "title": "The Institutional Transaction Lifecycle: From Space Request to Executed Lease",
+  "takeaway": "Most transaction delays happen because business terms weren't locked at LOI or funding/approvals weren't sequenced early.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-008",
+  "publishedAt": "2026-12-02T12:00:00",
+  "audioPath": "/audio/day-008-the-institutional-transaction-lifecycle-from-space-request-t-6356781.mp3",
+  "transcriptPath": "/transcripts/day-008-6356781.txt",
+  "audioBytes": 6356781,
+  "durationSeconds": 529,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1444,
+   "lra": 4.1,
+   "lufs": -17.1,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 7,
   "week": 1,
   "track": "Commercial Lease Mechanics & Deal Fluency",
