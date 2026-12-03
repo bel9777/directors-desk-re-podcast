@@ -1,5 +1,28 @@
 [
  {
+  "day": 9,
+  "week": 2,
+  "track": "Transaction Strategy & Negotiation Playbook",
+  "kind": "lesson",
+  "title": "Mastering the Letter of Intent (LOI): Lock the Economics Before Legal Starts",
+  "takeaway": "Never let a thin 1-page LOI go to legal — lock caps, options, TI rules, and SNDA in the LOI while you still have competitive leverage.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-009",
+  "publishedAt": "2026-12-03T12:00:00",
+  "audioPath": "/audio/day-009-mastering-the-letter-of-intent-loi-lock-the-economics-before-6430797.mp3",
+  "transcriptPath": "/transcripts/day-009-6430797.txt",
+  "audioBytes": 6430797,
+  "durationSeconds": 535,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1551,
+   "lra": 4.1,
+   "lufs": -17.0,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 8,
   "week": 2,
   "track": "Transaction Strategy & Negotiation Playbook",
