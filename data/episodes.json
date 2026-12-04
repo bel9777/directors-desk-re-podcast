@@ -1,5 +1,28 @@
 [
  {
+  "day": 10,
+  "week": 2,
+  "track": "Transaction Strategy & Negotiation Playbook",
+  "kind": "lesson",
+  "title": "Building a Negotiation Mandate: Target, Fallback, Walk-Away, and Concession Pricing",
+  "takeaway": "A 0.5% annual escalation reduction compounds every year and renewal; know its exact NPV before trading it for one month of free rent.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-010",
+  "publishedAt": "2026-12-04T12:00:00",
+  "audioPath": "/audio/day-010-building-a-negotiation-mandate-target-fallback-walk-away-and-6787917.mp3",
+  "transcriptPath": "/transcripts/day-010-6787917.txt",
+  "audioBytes": 6787917,
+  "durationSeconds": 565,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1606,
+   "lra": 4.2,
+   "lufs": -16.8,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 9,
   "week": 2,
   "track": "Transaction Strategy & Negotiation Playbook",
