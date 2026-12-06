@@ -1,5 +1,28 @@
 [
  {
+  "day": 12,
+  "week": 2,
+  "track": "Transaction Strategy & Negotiation Playbook",
+  "kind": "bridge",
+  "title": "Finance-to-Director Bridge: Net Effective Rent (NER) and NPV Trade-Offs",
+  "takeaway": "Landlords care deeply about face rent for building valuation — use that asymmetry to extract free rent, TI, or expense caps instead.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-012",
+  "publishedAt": "2026-12-06T12:00:00",
+  "audioPath": "/audio/day-012-finance-to-director-bridge-net-effective-rent-ner-and-npv-tr-6438861.mp3",
+  "transcriptPath": "/transcripts/day-012-6438861.txt",
+  "audioBytes": 6438861,
+  "durationSeconds": 536,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1522,
+   "lra": 3.8,
+   "lufs": -17.1,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 11,
   "week": 2,
   "track": "Transaction Strategy & Negotiation Playbook",
