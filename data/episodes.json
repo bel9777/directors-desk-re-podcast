@@ -1,5 +1,28 @@
 [
  {
+  "day": 13,
+  "week": 2,
+  "track": "Transaction Strategy & Negotiation Playbook",
+  "kind": "red_flags",
+  "title": "Options That Protect Optionality: Renewal, FMV Arbitration, ROFO, ROFR, and Termination",
+  "takeaway": "Baseball arbitration keeps FMV renewal disputes realistic, and explicit notice-survival or reminder clauses prevent accidental option forfeiture.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-013",
+  "publishedAt": "2026-12-07T12:00:00",
+  "audioPath": "/audio/day-013-options-that-protect-optionality-renewal-fmv-arbitration-rof-6289965.mp3",
+  "transcriptPath": "/transcripts/day-013-6289965.txt",
+  "audioBytes": 6289965,
+  "durationSeconds": 524,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1534,
+   "lra": 3.8,
+   "lufs": -16.9,
+   "dipSeconds": 0.1,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 12,
   "week": 2,
   "track": "Transaction Strategy & Negotiation Playbook",
