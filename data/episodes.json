@@ -1,5 +1,28 @@
 [
  {
+  "day": 14,
+  "week": 2,
+  "track": "Transaction Strategy & Negotiation Playbook",
+  "kind": "panel_qa",
+  "title": "Week 2 Executive & Panel Q&A Drill: Transaction Strategy & Negotiation",
+  "takeaway": "Own the mandate, the economics, the calendar, and the approvals — that is what a Director does on every transaction.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-014",
+  "publishedAt": "2026-12-08T12:00:00",
+  "audioPath": "/audio/day-014-week-2-executive-panel-q-a-drill-transaction-strategy-negoti-6521805.mp3",
+  "transcriptPath": "/transcripts/day-014-6521805.txt",
+  "audioBytes": 6521805,
+  "durationSeconds": 543,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1427,
+   "lra": 4.3,
+   "lufs": -16.6,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 13,
   "week": 2,
   "track": "Transaction Strategy & Negotiation Playbook",
