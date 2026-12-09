@@ -1,5 +1,28 @@
 [
  {
+  "day": 15,
+  "week": 3,
+  "track": "Acquisitions, Dispositions & Lease-vs-Buy",
+  "kind": "lesson",
+  "title": "Lease vs. Buy Analysis: NPV, Discount Rates, and Institutional Cost of Capital",
+  "takeaway": "For a tax-exempt institution, lease-vs-buy hinges on discount rate, hold horizon, lifecycle CapEx reserves, and mission control — not tax depreciation.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-015",
+  "publishedAt": "2026-12-09T12:00:00",
+  "audioPath": "/audio/day-015-lease-vs-buy-analysis-npv-discount-rates-and-institutional-c-6589197.mp3",
+  "transcriptPath": "/transcripts/day-015-6589197.txt",
+  "audioBytes": 6589197,
+  "durationSeconds": 549,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1539,
+   "lra": 4.0,
+   "lufs": -17.1,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 14,
   "week": 2,
   "track": "Transaction Strategy & Negotiation Playbook",
