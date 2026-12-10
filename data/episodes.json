@@ -1,5 +1,28 @@
 [
  {
+  "day": 16,
+  "week": 3,
+  "track": "Acquisitions, Dispositions & Lease-vs-Buy",
+  "kind": "lesson",
+  "title": "Site Selection and Space Programming: Picking the Right Building Before Pricing It",
+  "takeaway": "Separate must-have physical/zoning dealbreakers from nice-to-haves before touring a single site.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-016",
+  "publishedAt": "2026-12-10T12:00:00",
+  "audioPath": "/audio/day-016-site-selection-and-space-programming-picking-the-right-build-6308685.mp3",
+  "transcriptPath": "/transcripts/day-016-6308685.txt",
+  "audioBytes": 6308685,
+  "durationSeconds": 525,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1441,
+   "lra": 4.5,
+   "lufs": -17.1,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 15,
   "week": 3,
   "track": "Acquisitions, Dispositions & Lease-vs-Buy",
