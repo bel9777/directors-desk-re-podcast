@@ -1,5 +1,28 @@
 [
  {
+  "day": 17,
+  "week": 3,
+  "track": "Acquisitions, Dispositions & Lease-vs-Buy",
+  "kind": "lesson",
+  "title": "Acquisition Due Diligence: Environmental, Title, Survey, Zoning, and Building Condition",
+  "takeaway": "Never waive diligence contingencies until Phase I environmental, PCA 10-year CapEx, ALTA survey, and title exceptions are signed off.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-017",
+  "publishedAt": "2026-12-11T12:00:00",
+  "audioPath": "/audio/day-017-acquisition-due-diligence-environmental-title-survey-zoning--6695181.mp3",
+  "transcriptPath": "/transcripts/day-017-6695181.txt",
+  "audioBytes": 6695181,
+  "durationSeconds": 557,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1517,
+   "lra": 4.0,
+   "lufs": -16.8,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 16,
   "week": 3,
   "track": "Acquisitions, Dispositions & Lease-vs-Buy",
