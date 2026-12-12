@@ -1,5 +1,28 @@
 [
  {
+  "day": 18,
+  "week": 3,
+  "track": "Acquisitions, Dispositions & Lease-vs-Buy",
+  "kind": "walkthrough",
+  "title": "Deal Walkthrough: Acquiring a Leased Suburban Clinical Building vs. Renewing",
+  "takeaway": "Always run a two-way sensitivity table (discount rate vs. terminal value / CapEx) so executives see what assumption actually drives the recommendation.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-018",
+  "publishedAt": "2026-12-12T12:00:00",
+  "audioPath": "/audio/day-018-deal-walkthrough-acquiring-a-leased-suburban-clinical-buildi-6320493.mp3",
+  "transcriptPath": "/transcripts/day-018-6320493.txt",
+  "audioBytes": 6320493,
+  "durationSeconds": 526,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1552,
+   "lra": 3.9,
+   "lufs": -17.1,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 17,
   "week": 3,
   "track": "Acquisitions, Dispositions & Lease-vs-Buy",
