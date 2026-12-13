@@ -10,6 +10,15 @@
     <itunes:image href="https://bel9777.github.io/directors-desk-re-podcast/cover.png"/>
     <atom:link href="https://bel9777.github.io/directors-desk-re-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Day 19: Finance-to-Director Bridge: True Cost of Ownership and Capital Replacement Reserves</title>
+      <description>Acquisitions, Dispositions &amp; Lease-vs-Buy — Finance-to-Director Bridge: True Cost of Ownership and Capital Replacement Reserves. Rule of thumb: Real owned-building operating history plus an explicit $/SF annual capital reserve is the only honest baseline for ownership alternatives.</description>
+      <guid isPermaLink="false">directors-desk-re-day-019</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:episode>19</itunes:episode>
+      <enclosure url="https://bel9777.github.io/directors-desk-re-podcast/audio/day-019-finance-to-director-bridge-true-cost-of-ownership-and-capita-6311277.mp3" length="6311277" type="audio/mpeg"/>
+      <itunes:duration>8:45</itunes:duration>
+    </item>
+    <item>
       <title>Day 18: Deal Walkthrough: Acquiring a Leased Suburban Clinical Building vs. Renewing</title>
       <description>Acquisitions, Dispositions &amp; Lease-vs-Buy — Deal Walkthrough: Acquiring a Leased Suburban Clinical Building vs. Renewing. Rule of thumb: Always run a two-way sensitivity table (discount rate vs. terminal value / CapEx) so executives see what assumption actually drives the recommendation.</description>
       <guid isPermaLink="false">directors-desk-re-day-018</guid>

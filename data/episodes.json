@@ -1,5 +1,28 @@
 [
  {
+  "day": 19,
+  "week": 3,
+  "track": "Acquisitions, Dispositions & Lease-vs-Buy",
+  "kind": "bridge",
+  "title": "Finance-to-Director Bridge: True Cost of Ownership and Capital Replacement Reserves",
+  "takeaway": "Real owned-building operating history plus an explicit $/SF annual capital reserve is the only honest baseline for ownership alternatives.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-019",
+  "publishedAt": "2026-12-13T12:00:00",
+  "audioPath": "/audio/day-019-finance-to-director-bridge-true-cost-of-ownership-and-capita-6311277.mp3",
+  "transcriptPath": "/transcripts/day-019-6311277.txt",
+  "audioBytes": 6311277,
+  "durationSeconds": 525,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1405,
+   "lra": 3.5,
+   "lufs": -16.4,
+   "dipSeconds": 0.2,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 18,
   "week": 3,
   "track": "Acquisitions, Dispositions & Lease-vs-Buy",
