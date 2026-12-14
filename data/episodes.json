@@ -1,5 +1,28 @@
 [
  {
+  "day": 20,
+  "week": 3,
+  "track": "Acquisitions, Dispositions & Lease-vs-Buy",
+  "kind": "red_flags",
+  "title": "Five Acquisition and Disposition Traps (Zoning, Easements, Deed Restrictions, Prorations)",
+  "takeaway": "Check tax-roll timing, bond-counsel restrictions, and non-profit regulatory approvals before committing to any purchase or disposition timeline.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-020",
+  "publishedAt": "2026-12-14T12:00:00",
+  "audioPath": "/audio/day-020-five-acquisition-and-disposition-traps-zoning-easements-deed-6365709.mp3",
+  "transcriptPath": "/transcripts/day-020-6365709.txt",
+  "audioBytes": 6365709,
+  "durationSeconds": 530,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1428,
+   "lra": 4.0,
+   "lufs": -17.5,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 19,
   "week": 3,
   "track": "Acquisitions, Dispositions & Lease-vs-Buy",
