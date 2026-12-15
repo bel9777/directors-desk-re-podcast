@@ -1,5 +1,28 @@
 [
  {
+  "day": 21,
+  "week": 3,
+  "track": "Acquisitions, Dispositions & Lease-vs-Buy",
+  "kind": "panel_qa",
+  "title": "Week 3 Executive & Panel Q&A Drill: Acquisitions, Site Selection, and Lease-vs-Buy",
+  "takeaway": "Anchor ownership answers in sensitivity analysis, true lifecycle CapEx, and long-term mission control.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-021",
+  "publishedAt": "2026-12-15T12:00:00",
+  "audioPath": "/audio/day-021-week-3-executive-panel-q-a-drill-acquisitions-site-selection-6339501.mp3",
+  "transcriptPath": "/transcripts/day-021-6339501.txt",
+  "audioBytes": 6339501,
+  "durationSeconds": 528,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1310,
+   "lra": 3.6,
+   "lufs": -16.6,
+   "dipSeconds": 0.4,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 20,
   "week": 3,
   "track": "Acquisitions, Dispositions & Lease-vs-Buy",

@@ -1,5 +1,44 @@
 [
  {
+  "week": 3,
+  "key": "7ab05de58a",
+  "title": "Week 3: Acquisitions, Dispositions & Lease-vs-Buy (Days 15-21)",
+  "publishedAt": "2026-12-15T12:00:00",
+  "url": "https://bel9777.github.io/directors-desk-re-podcast/weekly/week-03-7ab05de58a-44929085.mp3",
+  "bytes": 44929085,
+  "durationSeconds": 3740,
+  "chapters": [
+   {
+    "start": 0,
+    "title": "Day 15: Lease vs. Buy Analysis: NPV, Discount Rates, and Institutional Cost of Capital"
+   },
+   {
+    "start": 549,
+    "title": "Day 16: Site Selection and Space Programming: Picking the Right Building Before Pricing It"
+   },
+   {
+    "start": 1074,
+    "title": "Day 17: Acquisition Due Diligence: Environmental, Title, Survey, Zoning, and Building Condition"
+   },
+   {
+    "start": 1631,
+    "title": "Day 18: Deal Walkthrough: Acquiring a Leased Suburban Clinical Building vs. Renewing"
+   },
+   {
+    "start": 2157,
+    "title": "Day 19: Finance-to-Director Bridge: True Cost of Ownership and Capital Replacement Reserves"
+   },
+   {
+    "start": 2682,
+    "title": "Day 20: Five Acquisition and Disposition Traps (Zoning, Easements, Deed Restrictions, Prorations)"
+   },
+   {
+    "start": 3212,
+    "title": "Day 21: Week 3 Executive & Panel Q&A Drill: Acquisitions, Site Selection, and Lease-vs-Buy"
+   }
+  ]
+ },
+ {
   "week": 2,
   "key": "d9f8c0f9c8",
   "title": "Week 2: Transaction Strategy & Negotiation Playbook (Days 8-14)",
