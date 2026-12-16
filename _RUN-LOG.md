@@ -20,3 +20,4 @@
 2026-12-12 07:02 OK made:1 ondisk:18 ledger:18 missing:0 key:dedicated PUSHED emailed:+1
 2026-12-13 07:02 OK made:1 ondisk:19 ledger:19 missing:0 key:dedicated PUSHED
 2026-12-14 07:01 OK made:1 ondisk:20 ledger:20 missing:0 key:dedicated PUSHED
+2026-12-15 07:02 OK made:1 ondisk:21 ledger:21 missing:0 key:dedicated PUSHED weekly:+1

@@ -1,5 +1,28 @@
 [
  {
+  "day": 22,
+  "week": 4,
+  "track": "Healthcare & Higher-Ed Institutional Real Estate",
+  "kind": "lesson",
+  "title": "Stark Law Space-Rental Exception (42 CFR 411.357): The Six Must-Haves",
+  "takeaway": "Stark is strict liability — an unsigned lease, undocumented free space, or above/below-FMV rent with a referral source is a major compliance violation.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-022",
+  "publishedAt": "2026-12-16T12:00:00",
+  "audioPath": "/audio/day-022-stark-law-space-rental-exception-42-cfr-411-357-the-six-must-6409485.mp3",
+  "transcriptPath": "/transcripts/day-022-6409485.txt",
+  "audioBytes": 6409485,
+  "durationSeconds": 534,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1506,
+   "lra": 3.9,
+   "lufs": -17.1,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 21,
   "week": 3,
   "track": "Acquisitions, Dispositions & Lease-vs-Buy",
