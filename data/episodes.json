@@ -1,5 +1,28 @@
 [
  {
+  "day": 23,
+  "week": 4,
+  "track": "Healthcare & Higher-Ed Institutional Real Estate",
+  "kind": "lesson",
+  "title": "Anti-Kickback Statute, Fair Market Value Appraisals, and Commercial Reasonableness",
+  "takeaway": "FMV proves the price is market; Commercial Reasonableness proves the institution actually needs the space regardless of referrals.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-023",
+  "publishedAt": "2026-12-17T12:00:00",
+  "audioPath": "/audio/day-023-anti-kickback-statute-fair-market-value-appraisals-and-comme-5811021.mp3",
+  "transcriptPath": "/transcripts/day-023-5811021.txt",
+  "audioBytes": 5811021,
+  "durationSeconds": 484,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1347,
+   "lra": 4.2,
+   "lufs": -17.1,
+   "dipSeconds": 0.3,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 22,
   "week": 4,
   "track": "Healthcare & Higher-Ed Institutional Real Estate",
