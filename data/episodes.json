@@ -1,5 +1,28 @@
 [
  {
+  "day": 24,
+  "week": 4,
+  "track": "Healthcare & Higher-Ed Institutional Real Estate",
+  "kind": "lesson",
+  "title": "Medical Office Buildings (MOB), Outpatient Clinics, and Hospital-Based Space",
+  "takeaway": "High clinical build-out costs and regulatory approval timelines mean medical renewals must start 24-36 months early and new leases need CON/permitting contingencies.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-024",
+  "publishedAt": "2026-12-18T12:00:00",
+  "audioPath": "/audio/day-024-medical-office-buildings-mob-outpatient-clinics-and-hospital-6649965.mp3",
+  "transcriptPath": "/transcripts/day-024-6649965.txt",
+  "audioBytes": 6649965,
+  "durationSeconds": 554,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1480,
+   "lra": 3.5,
+   "lufs": -16.9,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 23,
   "week": 4,
   "track": "Healthcare & Higher-Ed Institutional Real Estate",
