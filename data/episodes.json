@@ -1,5 +1,28 @@
 [
  {
+  "day": 25,
+  "week": 4,
+  "track": "Healthcare & Higher-Ed Institutional Real Estate",
+  "kind": "walkthrough",
+  "title": "Deal Walkthrough: Structuring a Clinical Lease That Clears Legal, Finance, and Compliance",
+  "takeaway": "A Director spots physician ownership, regulatory lead times, and FMV compliance at Stage 1 — never the week before signing.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-025",
+  "publishedAt": "2026-12-19T12:00:00",
+  "audioPath": "/audio/day-025-deal-walkthrough-structuring-a-clinical-lease-that-clears-le-6580269.mp3",
+  "transcriptPath": "/transcripts/day-025-6580269.txt",
+  "audioBytes": 6580269,
+  "durationSeconds": 548,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1526,
+   "lra": 4.0,
+   "lufs": -17.2,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 24,
   "week": 4,
   "track": "Healthcare & Higher-Ed Institutional Real Estate",
