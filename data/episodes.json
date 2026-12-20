@@ -1,5 +1,28 @@
 [
  {
+  "day": 26,
+  "week": 4,
+  "track": "Healthcare & Higher-Ed Institutional Real Estate",
+  "kind": "bridge",
+  "title": "Finance-to-Director Bridge: Non-Profit Property Tax Exemptions and PILOTs",
+  "takeaway": "Private landlords pass real estate taxes straight through to tax-exempt tenants; owning an exempt building can eliminate $4-$8/SF/yr in permanent occupancy cost.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-026",
+  "publishedAt": "2026-12-20T12:00:00",
+  "audioPath": "/audio/day-026-finance-to-director-bridge-non-profit-property-tax-exemption-7942509.mp3",
+  "transcriptPath": "/transcripts/day-026-7942509.txt",
+  "audioBytes": 7942509,
+  "durationSeconds": 661,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1747,
+   "lra": 4.4,
+   "lufs": -17.1,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 25,
   "week": 4,
   "track": "Healthcare & Higher-Ed Institutional Real Estate",
