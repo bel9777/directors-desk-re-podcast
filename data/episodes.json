@@ -1,5 +1,28 @@
 [
  {
+  "day": 28,
+  "week": 4,
+  "track": "Healthcare & Higher-Ed Institutional Real Estate",
+  "kind": "panel_qa",
+  "title": "Week 4 Executive & Panel Q&A Drill: Healthcare & Higher-Ed Real Estate",
+  "takeaway": "Combining finance fluency with healthcare compliance fluency puts you ahead of generic commercial brokers.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-028",
+  "publishedAt": "2026-12-22T12:00:00",
+  "audioPath": "/audio/day-028-week-4-executive-panel-q-a-drill-healthcare-higher-ed-real-e-5788557.mp3",
+  "transcriptPath": "/transcripts/day-028-5788557.txt",
+  "audioBytes": 5788557,
+  "durationSeconds": 482,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1284,
+   "lra": 4.2,
+   "lufs": -16.7,
+   "dipSeconds": 0.7,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 27,
   "week": 4,
   "track": "Healthcare & Higher-Ed Institutional Real Estate",
