@@ -1,5 +1,28 @@
 [
  {
+  "day": 29,
+  "week": 5,
+  "track": "Renewal Governance, Brokers & Revenue Assets",
+  "kind": "lesson",
+  "title": "Running an 18-to-36 Month Renewal Calendar Off Notice Dates",
+  "takeaway": "Run the portfolio off last-safe-decision dates and notice deadlines — once a notice window passes, leverage is gone.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-029",
+  "publishedAt": "2026-12-23T12:00:00",
+  "audioPath": "/audio/day-029-running-an-18-to-36-month-renewal-calendar-off-notice-dates-6055533.mp3",
+  "transcriptPath": "/transcripts/day-029-6055533.txt",
+  "audioBytes": 6055533,
+  "durationSeconds": 504,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1430,
+   "lra": 3.5,
+   "lufs": -17.3,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 28,
   "week": 4,
   "track": "Healthcare & Higher-Ed Institutional Real Estate",
