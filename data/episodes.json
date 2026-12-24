@@ -1,5 +1,28 @@
 [
  {
+  "day": 30,
+  "week": 5,
+  "track": "Renewal Governance, Brokers & Revenue Assets",
+  "kind": "lesson",
+  "title": "The One-Page Renewal Decision Brief: Integrating All Eight Inputs",
+  "takeaway": "One page per lease, decision at the top, eight inputs gathered by set dates — that is how a Director turns reactive renewals into a system.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-030",
+  "publishedAt": "2026-12-24T12:00:00",
+  "audioPath": "/audio/day-030-the-one-page-renewal-decision-brief-integrating-all-eight-in-7412301.mp3",
+  "transcriptPath": "/transcripts/day-030-7412301.txt",
+  "audioBytes": 7412301,
+  "durationSeconds": 617,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1694,
+   "lra": 4.0,
+   "lufs": -17.2,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 29,
   "week": 5,
   "track": "Renewal Governance, Brokers & Revenue Assets",
