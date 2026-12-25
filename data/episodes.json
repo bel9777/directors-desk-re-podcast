@@ -1,5 +1,28 @@
 [
  {
+  "day": 31,
+  "week": 5,
+  "track": "Renewal Governance, Brokers & Revenue Assets",
+  "kind": "lesson",
+  "title": "Directing Tenant-Rep Brokers: Scopes, Fee Structures, Rebates, and Conflicts",
+  "takeaway": "Understand how your broker gets paid so you can align their incentives via fee caps, rebates, written scopes, and strict dual-agency controls.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-031",
+  "publishedAt": "2026-12-25T12:00:00",
+  "audioPath": "/audio/day-031-directing-tenant-rep-brokers-scopes-fee-structures-rebates-a-6473421.mp3",
+  "transcriptPath": "/transcripts/day-031-6473421.txt",
+  "audioBytes": 6473421,
+  "durationSeconds": 539,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1466,
+   "lra": 4.1,
+   "lufs": -16.7,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 30,
   "week": 5,
   "track": "Renewal Governance, Brokers & Revenue Assets",
