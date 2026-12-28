@@ -1,5 +1,51 @@
 [
  {
+  "day": 34,
+  "week": 5,
+  "track": "Renewal Governance, Brokers & Revenue Assets",
+  "kind": "red_flags",
+  "title": "Five Adviser, Brokerage, and Landlord-Side Traps",
+  "takeaway": "Police dual agency, audit percentage-rent sales, and capture 50% of co-location fees on rooftop telecom licenses.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-034",
+  "publishedAt": "2026-12-28T12:00:00",
+  "audioPath": "/audio/day-034-five-adviser-brokerage-and-landlord-side-traps-6079149.mp3",
+  "transcriptPath": "/transcripts/day-034-6079149.txt",
+  "audioBytes": 6079149,
+  "durationSeconds": 506,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1372,
+   "lra": 3.6,
+   "lufs": -16.9,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
+  "day": 33,
+  "week": 5,
+  "track": "Renewal Governance, Brokers & Revenue Assets",
+  "kind": "bridge",
+  "title": "Finance-to-Director Bridge: Managing Revenue Assets, Retail Mix, and Cell-Tower Licenses",
+  "takeaway": "On revenue real estate, collect every dollar already owed and re-sign expired leases before chasing exotic retail strategy.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-033",
+  "publishedAt": "2026-12-27T12:00:00",
+  "audioPath": "/audio/day-033-finance-to-director-bridge-managing-revenue-assets-retail-mi-7013133.mp3",
+  "transcriptPath": "/transcripts/day-033-7013133.txt",
+  "audioBytes": 7013133,
+  "durationSeconds": 584,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1552,
+   "lra": 4.2,
+   "lufs": -16.8,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 32,
   "week": 5,
   "track": "Renewal Governance, Brokers & Revenue Assets",
