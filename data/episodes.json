@@ -1,5 +1,28 @@
 [
  {
+  "day": 35,
+  "week": 5,
+  "track": "Renewal Governance, Brokers & Revenue Assets",
+  "kind": "panel_qa",
+  "title": "Week 5 Executive & Panel Q&A Drill: Renewal Governance, Brokers, and Revenue",
+  "takeaway": "Structure, notice-date discipline, and clean financial tracking turn scattered portfolio tasks into repeatable governance.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-035",
+  "publishedAt": "2026-12-29T12:00:00",
+  "audioPath": "/audio/day-035-week-5-executive-panel-q-a-drill-renewal-governance-brokers--6463053.mp3",
+  "transcriptPath": "/transcripts/day-035-6463053.txt",
+  "audioBytes": 6463053,
+  "durationSeconds": 538,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1300,
+   "lra": 4.0,
+   "lufs": -16.8,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 34,
   "week": 5,
   "track": "Renewal Governance, Brokers & Revenue Assets",
