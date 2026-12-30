@@ -1,5 +1,28 @@
 [
  {
+  "day": 36,
+  "week": 6,
+  "track": "ASC 842 Lease Accounting & Portfolio Data Governance",
+  "kind": "lesson",
+  "title": "ASC 842 Fundamentals: Operating vs. Finance Leases and the Five Classification Tests",
+  "takeaway": "Both operating and finance leases go on the balance sheet; the five classification tests determine whether expense is straight-line or front-loaded.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-036",
+  "publishedAt": "2026-12-30T12:00:00",
+  "audioPath": "/audio/day-036-asc-842-fundamentals-operating-vs-finance-leases-and-the-fiv-7041645.mp3",
+  "transcriptPath": "/transcripts/day-036-7041645.txt",
+  "audioBytes": 7041645,
+  "durationSeconds": 586,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1699,
+   "lra": 3.7,
+   "lufs": -17.0,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 35,
   "week": 5,
   "track": "Renewal Governance, Brokers & Revenue Assets",
