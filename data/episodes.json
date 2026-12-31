@@ -1,5 +1,28 @@
 [
  {
+  "day": 37,
+  "week": 6,
+  "track": "ASC 842 Lease Accounting & Portfolio Data Governance",
+  "kind": "lesson",
+  "title": "Lease Term, Reasonably Certain Options, and the Incremental Borrowing Rate (IBR)",
+  "takeaway": "Heavy specialized build-out can make a renewal option 'reasonably certain,' instantly doubling the recorded lease liability.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-037",
+  "publishedAt": "2026-12-31T12:00:00",
+  "audioPath": "/audio/day-037-lease-term-reasonably-certain-options-and-the-incremental-bo-6292845.mp3",
+  "transcriptPath": "/transcripts/day-037-6292845.txt",
+  "audioBytes": 6292845,
+  "durationSeconds": 524,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1469,
+   "lra": 4.0,
+   "lufs": -17.0,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 36,
   "week": 6,
   "track": "ASC 842 Lease Accounting & Portfolio Data Governance",

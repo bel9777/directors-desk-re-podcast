@@ -10,6 +10,15 @@
     <itunes:image href="https://bel9777.github.io/directors-desk-re-podcast/cover.png"/>
     <atom:link href="https://bel9777.github.io/directors-desk-re-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Day 37: Lease Term, Reasonably Certain Options, and the Incremental Borrowing Rate (IBR)</title>
+      <description>ASC 842 Lease Accounting &amp; Portfolio Data Governance — Lease Term, Reasonably Certain Options, and the Incremental Borrowing Rate (IBR). Rule of thumb: Heavy specialized build-out can make a renewal option &#x27;reasonably certain,&#x27; instantly doubling the recorded lease liability.</description>
+      <guid isPermaLink="false">directors-desk-re-day-037</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:episode>37</itunes:episode>
+      <enclosure url="https://bel9777.github.io/directors-desk-re-podcast/audio/day-037-lease-term-reasonably-certain-options-and-the-incremental-bo-6292845.mp3" length="6292845" type="audio/mpeg"/>
+      <itunes:duration>8:44</itunes:duration>
+    </item>
+    <item>
       <title>Day 36: ASC 842 Fundamentals: Operating vs. Finance Leases and the Five Classification Tests</title>
       <description>ASC 842 Lease Accounting &amp; Portfolio Data Governance — ASC 842 Fundamentals: Operating vs. Finance Leases and the Five Classification Tests. Rule of thumb: Both operating and finance leases go on the balance sheet; the five classification tests determine whether expense is straight-line or front-loaded.</description>
       <guid isPermaLink="false">directors-desk-re-day-036</guid>
