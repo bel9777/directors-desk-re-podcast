@@ -10,6 +10,15 @@
     <itunes:image href="https://bel9777.github.io/directors-desk-re-podcast/cover.png"/>
     <atom:link href="https://bel9777.github.io/directors-desk-re-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Day 38: Lease vs. Non-Lease Components: Fixed CAM, Taxes, Insurance, and Practical Expedients</title>
+      <description>ASC 842 Lease Accounting &amp; Portfolio Data Governance — Lease vs. Non-Lease Components: Fixed CAM, Taxes, Insurance, and Practical Expedients. Rule of thumb: Variable NNN charges stay off the balance sheet; fixed CAM and component-combination elections directly change the recorded liability.</description>
+      <guid isPermaLink="false">directors-desk-re-day-038</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+      <itunes:episode>38</itunes:episode>
+      <enclosure url="https://bel9777.github.io/directors-desk-re-podcast/audio/day-038-lease-vs-non-lease-components-fixed-cam-taxes-insurance-and--6369741.mp3" length="6369741" type="audio/mpeg"/>
+      <itunes:duration>8:50</itunes:duration>
+    </item>
+    <item>
       <title>Day 37: Lease Term, Reasonably Certain Options, and the Incremental Borrowing Rate (IBR)</title>
       <description>ASC 842 Lease Accounting &amp; Portfolio Data Governance — Lease Term, Reasonably Certain Options, and the Incremental Borrowing Rate (IBR). Rule of thumb: Heavy specialized build-out can make a renewal option &#x27;reasonably certain,&#x27; instantly doubling the recorded lease liability.</description>
       <guid isPermaLink="false">directors-desk-re-day-037</guid>

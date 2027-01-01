@@ -1,5 +1,28 @@
 [
  {
+  "day": 38,
+  "week": 6,
+  "track": "ASC 842 Lease Accounting & Portfolio Data Governance",
+  "kind": "lesson",
+  "title": "Lease vs. Non-Lease Components: Fixed CAM, Taxes, Insurance, and Practical Expedients",
+  "takeaway": "Variable NNN charges stay off the balance sheet; fixed CAM and component-combination elections directly change the recorded liability.",
+  "format": "two-host",
+  "guid": "directors-desk-re-day-038",
+  "publishedAt": "2027-01-01T12:00:00",
+  "audioPath": "/audio/day-038-lease-vs-non-lease-components-fixed-cam-taxes-insurance-and--6369741.mp3",
+  "transcriptPath": "/transcripts/day-038-6369741.txt",
+  "audioBytes": 6369741,
+  "durationSeconds": 530,
+  "ttsModel": "gemini-3.8-flash-tts",
+  "metrics": {
+   "words": 1496,
+   "lra": 4.2,
+   "lufs": -17.3,
+   "dipSeconds": 0.0,
+   "silenceRatio": 0.0
+  }
+ },
+ {
   "day": 37,
   "week": 6,
   "track": "ASC 842 Lease Accounting & Portfolio Data Governance",
