@@ -35,3 +35,4 @@
 2026-12-28 07:04 OK made:2 ondisk:34 ledger:34 missing:0 key:dedicated PUSHED
 2026-12-29 07:03 OK made:1 ondisk:35 ledger:35 missing:0 key:dedicated PUSHED weekly:+1
 2026-12-30 07:03 OK made:1 ondisk:36 ledger:36 missing:0 key:dedicated PUSHED
+2027-01-01 07:01 OK made:1 ondisk:38 ledger:38 missing:0 key:dedicated PUSHED
